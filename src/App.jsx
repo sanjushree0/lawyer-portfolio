@@ -1,0 +1,23 @@
+import Navbar from "./components/Navbar";
+import Hero from "./components/Hero";
+import About from "./components/About";
+import Map from "./components/Map";
+import Footer from "./components/Footer";
+import Contact from "./components/Contact";
+
+function App() {
+  return (
+    <>
+      <Navbar />
+      <Hero />
+      <About />
+    
+      <Contact />
+      
+      <Map />
+      <Footer />
+    </>
+  );
+}
+
+export default App;
